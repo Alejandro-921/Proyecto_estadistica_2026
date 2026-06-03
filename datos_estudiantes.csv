@@ -1,0 +1,116 @@
+Carrera,Estado_Aprobacion,Materias_Aprobadas,Edad
+Ing. Sistemas,Aprobado,8,20
+Contabilidad,Reprobado,3,22
+Derecho,Aprobado,6,24
+Medicina,En curso,5,19
+Economía,Aprobado,9,21
+Ing. Sistemas,Reprobado,2,23
+Contabilidad,Aprobado,7,25
+Derecho,En curso,4,20
+Medicina,Aprobado,10,22
+Economía,Reprobado,1,19
+Ing. Sistemas,Aprobado,6,21
+Contabilidad,Aprobado,8,20
+Derecho,Reprobado,3,23
+Medicina,Aprobado,7,24
+Economía,En curso,5,22
+Ing. Sistemas,Aprobado,9,19
+Contabilidad,Reprobado,2,21
+Derecho,Aprobado,6,20
+Medicina,Aprobado,8,25
+Economía,Aprobado,4,23
+Ing. Sistemas,En curso,5,22
+Contabilidad,Aprobado,7,19
+Derecho,Aprobado,9,21
+Medicina,Reprobado,1,20
+Economía,Aprobado,6,24
+Ing. Sistemas,Aprobado,8,23
+Contabilidad,En curso,3,22
+Derecho,Aprobado,7,19
+Medicina,Aprobado,5,21
+Economía,Reprobado,2,20
+Ing. Sistemas,Aprobado,10,25
+Contabilidad,Aprobado,6,23
+Derecho,Reprobado,4,22
+Medicina,En curso,8,19
+Economía,Aprobado,7,21
+Ing. Sistemas,Aprobado,5,20
+Contabilidad,Aprobado,9,24
+Derecho,Aprobado,3,23
+Medicina,Reprobado,6,22
+Economía,Aprobado,8,19
+Ing. Sistemas,En curso,4,21
+Contabilidad,Reprobado,2,20
+Derecho,Aprobado,7,25
+Medicina,Aprobado,9,23
+Economía,Aprobado,5,22
+Ing. Sistemas,Aprobado,6,19
+Contabilidad,Aprobado,8,21
+Derecho,En curso,4,20
+Medicina,Aprobado,7,24
+Economía,Reprobado,3,23
+Ing. Sistemas,Aprobado,9,22
+Contabilidad,Aprobado,5,19
+Derecho,Reprobado,2,21
+Medicina,Aprobado,8,20
+Economía,En curso,6,25
+Ing. Sistemas,Aprobado,7,23
+Contabilidad,Aprobado,4,22
+Derecho,Aprobado,9,19
+Medicina,Reprobado,3,21
+Economía,Aprobado,7,20
+Ing. Sistemas,En curso,5,24
+Contabilidad,Aprobado,8,23
+Derecho,Aprobado,6,22
+Medicina,Aprobado,10,19
+Economía,Reprobado,2,21
+Ing. Sistemas,Aprobado,7,20
+Contabilidad,En curso,4,25
+Derecho,Aprobado,8,23
+Medicina,Aprobado,5,22
+Economía,Aprobado,9,19
+Ing. Sistemas,Reprobado,3,21
+Contabilidad,Aprobado,7,20
+Derecho,Aprobado,6,24
+Medicina,En curso,4,23
+Economía,Aprobado,8,22
+Ing. Sistemas,Aprobado,9,19
+Contabilidad,Aprobado,5,21
+Derecho,Reprobado,2,20
+Medicina,Aprobado,7,25
+Economía,Aprobado,6,23
+Ing. Sistemas,En curso,4,22
+Contabilidad,Reprobado,3,19
+Derecho,Aprobado,8,21
+Medicina,Aprobado,9,20
+Economía,Aprobado,5,24
+Ing. Sistemas,Aprobado,7,23
+Contabilidad,Aprobado,6,22
+Derecho,En curso,4,19
+Medicina,Reprobado,2,21
+Economía,Aprobado,8,20
+Ing. Sistemas,Aprobado,9,25
+Contabilidad,Aprobado,5,23
+Derecho,Aprobado,7,22
+Medicina,Aprobado,6,19
+Economía,Reprobado,3,21
+Ing. Sistemas,En curso,4,20
+Contabilidad,Aprobado,8,24
+Derecho,Aprobado,9,23
+Medicina,Aprobado,5,22
+Economía,Aprobado,7,19
+Ing. Sistemas,Reprobado,2,21
+Contabilidad,Aprobado,6,20
+Derecho,Aprobado,8,25
+Medicina,En curso,4,23
+Economía,Aprobado,9,22
+Ing. Sistemas,Aprobado,5,19
+Contabilidad,Reprobado,3,21
+Derecho,Aprobado,7,20
+Medicina,Aprobado,8,24
+Economía,Aprobado,6,23
+Ing. Sistemas,En curso,4,22
+Contabilidad,Aprobado,9,19
+Derecho,Aprobado,5,21
+Medicina,Reprobado,2,20
+Economía,Aprobado,7,25
